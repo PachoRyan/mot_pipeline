@@ -1,0 +1,12 @@
+ultralytics>=8.3.0
+filterpy>=1.4.5
+scipy>=1.11
+# IMPORTANT: motmetrics 1.x is not compatible with NumPy 2.x
+# (it calls np.asfarray which was removed in NumPy 2.0).
+# Pin <2 until motmetrics releases a fix.
+numpy<2
+opencv-python>=4.8
+motmetrics>=1.4.0
+pandas>=2.0
+tqdm>=4.65
+kagglehub>=0.3.0
