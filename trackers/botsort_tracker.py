@@ -1,7 +1,7 @@
 """
 BoT-SORT (Aharon et al., 2022): ByteTrack two-stage association with a
 size-aware Kalman filter on [cx, cy, w, h], global motion compensation
-(GMC) and gated appearance fusion. Handcrafted, using an HS colour
+(GMC) and gated appearance fusion. Using an HS colour
 histogram instead of a ReID network. update(detections, image) uses GMC
 and appearance when an image is given; without it, motion only.
 """
